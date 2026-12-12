@@ -49,6 +49,7 @@ jobs:
             > target\python\fixture_results.tsv
           CIBW_ENVIRONMENT_LINUX: >-
             PATH="$HOME/.cargo/bin:$PATH"
+            RUSTFLAGS="-C target-feature=-crt-static"
             RICEMATH_CUBIC_EOS_RESULTS=/project/target/python/fixture_results.tsv
           CIBW_ENVIRONMENT_MACOS: RICEMATH_CUBIC_EOS_RESULTS="$GITHUB_WORKSPACE/target/python/fixture_results.tsv"
           CIBW_ENVIRONMENT_WINDOWS: RICEMATH_CUBIC_EOS_RESULTS="$GITHUB_WORKSPACE/target/python/fixture_results.tsv"
